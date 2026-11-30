@@ -8,15 +8,17 @@ AI product leader in San Francisco (VP Product at [Green](https://green.com); pr
 
 ## Zero-Install Cloud MCP Oracles (Try in 5 Seconds)
 
-Three live Streamable HTTP MCP servers on Cloudflare Workers (`2025-03-26`) with unlimited free tiers and zero signup. Pay-per-call USDC (`x402`) or Polar Pro keys unlock synthesis and compliance checks.
+Four live Streamable HTTP MCP servers on Cloudflare Workers (`2025-03-26`) with unlimited free tiers and zero signup. Pay-per-call USDC (`x402`) or Polar Pro keys unlock synthesis, hardware SWAP routing, and compliance checks.
 
 | Oracle | Free Tools (No Auth Required) | Metered / Pro | Try Live | Links |
 |---|---|---|---|---|
+| **[Qasmguard](https://github.com/raydeoliveira/qasmguard)** | `q_lint_qasm`, `q_profile_circuit`, `q_simulate`, `q_pauli_group` | `$0.005–$0.02` / [$29 Pro](https://buy.polar.sh/polar_cl_jVwE1kenBe8QH2J2JyEQxsjXMpWUCopxTr42o0i1fJj) | [Browser Demo](https://www.raymonddeoliveira.com/software#qasmguard-example) | [Apify](https://apify.com/raydeoliveira/qasmguard-mcp) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/qasmguard) |
 | **[RFBench](https://github.com/raydeoliveira/rfbench)** | `rf_smith_transform`, `rf_link_budget`, `rf_txline`, `rf_touchstone_analyze` | `$0.01–$0.02` / [$29 Pro](https://buy.polar.sh/polar_cl_mOqAzUHFS8WLUnO5GA1QR7C7933zfjDqIA4h44MLSGA) | [Browser Demo](https://www.raymonddeoliveira.com/software#rfbench-example) | [Apify](https://apify.com/raydeoliveira/rfbench-mcp) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/rfbench) |
 | **[FlightMortem](https://github.com/raydeoliveira/flightmortem)** | `fm_inspect_log`, `fm_power_health`, `fm_fft_spectrum`, `fm_crash_diagnose` | `$0.01–$0.015` / [$29 Pro](https://buy.polar.sh/polar_cl_qBGivPZfy8sSjg81OkKqtWmXZqGorfs4jLAQC4QojVO) | [Browser Demo](https://www.raymonddeoliveira.com/software#flightmortem-example) | [Apify](https://apify.com/raydeoliveira/flightmortem-mcp) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/flightmortem) |
 | **[Spatial MCP Oracle](https://github.com/raydeoliveira/spatial-mcp-worker)** | `spatial_link_budget`, `spatial_list_quirks` | `$0.005–$0.01` x402 / Bundle | [Quickstart](https://github.com/raydeoliveira/spatial-mcp-worker#try-a-display-link-budget) | [Glama](https://glama.ai/mcp/servers/raydeoliveira/spatial-mcp-worker) · [Hub](https://www.raymonddeoliveira.com/software#spatial-mcp-worker) |
 
 ```bash
+claude mcp add --transport http qasmguard https://qasmguard-mcp.raymond-deoliveira.workers.dev/mcp
 claude mcp add --transport http rfbench https://rfbench-mcp.raymond-deoliveira.workers.dev/mcp
 claude mcp add --transport http flightmortem https://flightmortem-mcp.raymond-deoliveira.workers.dev/mcp
 claude mcp add --transport http spatial-mcp-worker https://spatial-mcp-worker.raymond-deoliveira.workers.dev/mcp
@@ -51,8 +53,8 @@ brew install dutybench edidsmith xrctl depthpipe glassweave stereoweave luxdmx e
 | **[uvcpipe](https://github.com/raydeoliveira/uvcpipe)** | `225 KB` | Cross-OS C17 UVC HDMI capture, localhost MJPEG viewer & CH9329 serial HID CLI + MCP (`macOS`/`Linux`/`Windows`) | Free Eyes · [$19 Pro](https://buy.polar.sh/polar_cl_ZYe4DgatGrujYxoXUQ80f2zwwuM71Jspoxdew1Iac1c) Live HID | [Hub](https://www.raymonddeoliveira.com/software#uvcpipe) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe) |
 
 ### Agent Skills (`skills.sh`) & Official MCP Registry
-- **Official MCP Registry (13/13 active):** [`io.github.raydeoliveira/*`](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
-- **Agent Skills:** Every repository ships a `SKILL.md` (`npx skills add raydeoliveira/<slug>`, e.g. `npx skills add raydeoliveira/rfbench`, `npx skills add raydeoliveira/flightmortem`, `npx skills add raydeoliveira/dutybench`, `npx skills add raydeoliveira/uvcpipe`, `npx skills add raydeoliveira/pdprobe`).
+- **Official MCP Registry (14/14 active):** [`io.github.raydeoliveira/*`](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
+- **Agent Skills:** Every repository ships a `SKILL.md` (`npx skills add raydeoliveira/<slug>`, e.g. `npx skills add raydeoliveira/qasmguard`, `npx skills add raydeoliveira/rfbench`, `npx skills add raydeoliveira/flightmortem`, `npx skills add raydeoliveira/dutybench`, `npx skills add raydeoliveira/uvcpipe`, `npx skills add raydeoliveira/pdprobe`).
 
 ---
 
