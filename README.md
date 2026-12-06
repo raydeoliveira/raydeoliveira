@@ -28,15 +28,14 @@ claude mcp add --transport http spatial-mcp-worker https://spatial-mcp-worker.ra
 
 ---
 
-## Local Hardware, Firmware & Bench CLIs + MCP Servers (10 Tools)
+## Local Hardware, Firmware & Bench CLIs + MCP Servers (11 Tools)
 
-Ten clean-room C17, Swift, and Python utilities (`142 KB` to `1.9 MB`, zero runtime packages, `--json` + `--describe` + stdio MCP, and 15-second rollback safety on hardware writes).
+Eleven clean-room C17, Swift, and Python utilities (`142 KB` to `1.9 MB`, zero runtime packages, `--json` + `--describe` + stdio MCP, and 15-second rollback safety on hardware writes).
 
-**Install via Homebrew (`macOS` Apple Silicon, `Linux x86_64` for `pdprobe`/`uvcpipe`, `Python 3.12+` for `dutybench`):**
+**Install via Homebrew (`macOS` Apple Silicon; `Linux x86_64` for `pdprobe`/`uvcpipe`; `macOS` and `Linux` on arm64 and x86_64 for `gcodeguard`; `Python 3.12+` for `dutybench`). Homebrew 7 needs the full `raydeoliveira/tap/<name>`: after a bare `brew tap`, a short name is refused as coming from an untrusted tap.**
 
 ```bash
-brew tap raydeoliveira/tap
-brew install dutybench edidsmith xrctl depthpipe glassweave stereoweave luxdmx ergctl pdprobe uvcpipe
+brew install raydeoliveira/tap/{dutybench,edidsmith,xrctl,depthpipe,glassweave,stereoweave,luxdmx,ergctl,pdprobe,uvcpipe,gcodeguard}
 ```
 
 **Spatial 3D Wedge Complete Bundle:** [**All 4 Spatial CLIs for $49 one-time (save $57 vs. $106 separately)**](https://buy.polar.sh/polar_cl_KTtCY3iQC4bzjqp93aC6LCog8UZqzZzuDgkAs3BvF74) (includes 4 perpetual keys for 3 devices each + unlocked `spatial-mcp-worker` calls).
@@ -53,9 +52,10 @@ brew install dutybench edidsmith xrctl depthpipe glassweave stereoweave luxdmx e
 | **[Ergctl](https://github.com/raydeoliveira/ergctl)** | `1.90 MB` | Free macOS FTMS & Concept2 PM5 CLI, live TUI, `.fit`/TCX/CSV export & live bidirectional AI-coaching loop | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_yZX7OxANm5KpsXGmC233dm9mMCtARhSPMuFjw0XfvhT) | [Hub](https://www.raymonddeoliveira.com/software#ergctl) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/ergctl) |
 | **[pdprobe](https://github.com/raydeoliveira/pdprobe)** | `212 KB` | C17 macOS & Linux USB-C PDO/cable bottleneck auditor, Power-Z KM003C / FNIRSI FNB58 telemetry & PD/PPS trigger | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_oS3ab3YwDFdjshc4Fd3dTqa6cGsnJKJyHUnlt2fWdQz) | [Hub](https://www.raymonddeoliveira.com/software#pdprobe) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/pdprobe) |
 | **[uvcpipe](https://github.com/raydeoliveira/uvcpipe)** | `225 KB` | Cross-OS C17 UVC HDMI capture, localhost MJPEG viewer & CH9329 serial HID CLI + MCP (`macOS`/`Linux`/`Windows`) | Free Eyes · [$19 Pro](https://buy.polar.sh/polar_cl_ZYe4DgatGrujYxoXUQ80f2zwwuM71Jspoxdew1Iac1c) Live HID | [Hub](https://www.raymonddeoliveira.com/software#uvcpipe) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe) |
+| **[gcodeguard](https://github.com/raydeoliveira/gcodeguard)** | `205 KB` | C17 preflight check for sliced 3D-printer G-code (Marlin, Prusa, Klipper, RepRapFirmware, Bambu): moves outside the bed, cold extrusion, EEPROM writes & truncated files; CLI + MCP (`macOS`/`Linux`/`Windows`) | Free | [Release](https://github.com/raydeoliveira/gcodeguard/releases/tag/v0.1.0) · [Glama](https://glama.ai/mcp/servers/raydeoliveira/gcodeguard) |
 
 ### Agent Skills (`skills.sh`) & Official MCP Registry
-- **Official MCP Registry (15/15 active):** [`io.github.raydeoliveira/*`](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
+- **Official MCP Registry (16/16 active):** [`io.github.raydeoliveira/*`](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
 - **Agent Skills:** Every repository ships a `SKILL.md` (`npx skills add raydeoliveira/<slug>`, e.g. `npx skills add raydeoliveira/qasmguard`, `npx skills add raydeoliveira/qecguard`, `npx skills add raydeoliveira/rfbench`, `npx skills add raydeoliveira/flightmortem`, `npx skills add raydeoliveira/dutybench`, `npx skills add raydeoliveira/uvcpipe`, `npx skills add raydeoliveira/pdprobe`).
 
 ---
