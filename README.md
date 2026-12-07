@@ -32,7 +32,7 @@ claude mcp add --transport http spatial-mcp-worker https://spatial-mcp-worker.ra
 
 Eleven clean-room C17, Swift, and Python utilities (`142 KB` to `1.9 MB`, zero runtime packages, `--json` + `--describe` + stdio MCP, and 15-second rollback safety on hardware writes).
 
-**Install via Homebrew (`macOS` Apple Silicon; `Linux x86_64` for `pdprobe`/`uvcpipe`; `macOS` and `Linux` on arm64 and x86_64 for `gcodeguard`; `Python 3.12+` for `dutybench`). Homebrew 7 needs the full `raydeoliveira/tap/<name>`: after a bare `brew tap`, a short name is refused as coming from an untrusted tap.**
+**Install via Homebrew (`macOS` Apple Silicon; `Linux x86_64` for `edidsmith`/`glassweave`/`luxdmx`/`pdprobe`/`uvcpipe`/`xrctl`; `macOS` and `Linux` on arm64 and x86_64 for `gcodeguard`; `Python 3.12+` for `dutybench`). Homebrew 7 needs the full `raydeoliveira/tap/<name>`: after a bare `brew tap`, a short name is refused as coming from an untrusted tap.**
 
 ```bash
 brew install raydeoliveira/tap/{dutybench,edidsmith,xrctl,depthpipe,glassweave,stereoweave,luxdmx,ergctl,pdprobe,uvcpipe,gcodeguard}
