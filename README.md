@@ -1,22 +1,43 @@
 # Raymond de Oliveira
 
-AI product leader in San Francisco (VP Product at [Green](https://green.com); previously Klarity/Within, Limit, NEXT Insurance, and Bain). Outside my day job, I build algorithmic trading systems and tiny, zero-dependency CLI utilities and MCP servers for hardware, firmware, RF, drone forensics, LAN lighting, 3D displays, and AI agents.
+I’m VP Product at [Green](https://green.com) in San Francisco. I work on AI agents for the person with money in the bank.
 
-**[Website](https://www.raymonddeoliveira.com)** · **[Software Hub & Browser Workbench](https://www.raymonddeoliveira.com/software#workbench)** · **[Spatial 3D Bundle ($49)](https://www.raymonddeoliveira.com/software#bundle)** · **[Glama MCPs](https://glama.ai/mcp/servers?query=author%3Araydeoliveira)** · **[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)** · **[Substack](https://raymonddeoliveira.substack.com/)** · **[X (@rayofolives)](https://x.com/rayofolives)**
+At Klarity, now Within, I built evaluations for the models reading accounting documents. Support escalations fell by about 30% after we redesigned the workflows. Earlier, at NEXT Insurance, I took small-business products through approval in 51 jurisdictions.
 
----
+[More about my work](https://www.raymonddeoliveira.com/about) · [Advising founders](https://www.raymonddeoliveira.com/work-with-me) · [Essays and talks](https://www.raymonddeoliveira.com/writing) · [Email](mailto:contact@raymonddeoliveira.com)
 
-## Zero-Install Cloud MCP Oracles (Try in 5 Seconds)
+## What I build on my own time
 
-Five live Streamable HTTP MCP servers on Cloudflare Workers (`2025-03-26`) with unlimited free tiers and zero signup. Pay-per-call USDC (`x402`) or Polar Pro keys unlock synthesis, hardware SWAP routing, and compliance checks.
+There’s a small problem with using remote desktop software to find out why a computer won’t boot. It has to boot first.
 
-| Oracle | Free Tools (No Auth Required) | Metered / Pro | Try Live | Glama & Links |
+I wrote [UVCpipe](https://www.raymonddeoliveira.com/software/uvcpipe) to show that screen in a browser through a USB capture card. I tested the viewer with a simulated signal. You can try it without a card on an Apple Silicon Mac or an x86-64 Linux machine.
+
+```bash
+brew install raydeoliveira/tap/uvcpipe
+uvcpipe view --sim --port 0
+```
+
+The command prints a local address. You should see color bars in your browser. Ctrl+C stops the viewer.
+
+Two of my other tools run in a browser with the sample data already filled in.
+
+- [RFBench](https://www.raymonddeoliveira.com/software/rfbench) shows how much power comes back from an antenna. The example reflects 38.46%. At 50 Ω resistance and zero reactance it reflects none.
+- [FlightMortem](https://www.raymonddeoliveira.com/software/flightmortem) compares two simulated batteries that look identical at rest. At 30 amps one sags by more than twice as much as the other.
+
+[All sixteen tools](https://www.raymonddeoliveira.com/software) · [Browser workbench](https://www.raymonddeoliveira.com/software#workbench) · [Glama](https://glama.ai/mcp/servers?query=author%3Araydeoliveira) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
+
+<details>
+<summary>Five hosted MCP servers, free calls and setup commands</summary>
+
+These run over HTTPS on Cloudflare Workers. You can try the free calls without an account. For paid calls I accept USDC on Base through x402 or a license key through Polar.
+
+| Server | Free Tools (No Auth Required) | Metered / Pro | Try Live | Glama & Links |
 |---|---|---|---|---|
 | **[Qasmguard](https://github.com/raydeoliveira/qasmguard)** | `q_lint_qasm`, `q_profile_circuit`, `q_simulate`, `q_pauli_group` | `$0.005–$0.02` / [$29 Pro](https://buy.polar.sh/polar_cl_jVwE1kenBe8QH2J2JyEQxsjXMpWUCopxTr42o0i1fJj) | [Browser Demo](https://www.raymonddeoliveira.com/software#qasmguard-example) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/qasmguard/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/qasmguard) · [Apify](https://apify.com/raydeoliveira/qasmguard-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qasmguard) |
 | **[Qecguard](https://github.com/raydeoliveira/qecguard)** | `qec_lint_dem`, `qec_inspect_dem`, `qec_synth_dem`, `qec_sample_syndromes` | `$0.005–$0.015` / [$29 Pro](https://buy.polar.sh/polar_cl_wR1HjdzKCoTLuPz0At9APGLuKvnQkTBMBJIZj0gNPG9) | [Browser Demo](https://www.raymonddeoliveira.com/software#qecguard-example) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/qecguard/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/qecguard) · [Apify](https://apify.com/raydeoliveira/qecguard-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/qecguard) |
-| **[RFBench](https://github.com/raydeoliveira/rfbench)** | `rf_smith_transform`, `rf_link_budget`, `rf_txline`, `rf_touchstone_analyze` | `$0.01–$0.02` / [$29 Pro](https://buy.polar.sh/polar_cl_mOqAzUHFS8WLUnO5GA1QR7C7933zfjDqIA4h44MLSGA) | [Browser Demo](https://www.raymonddeoliveira.com/software#rfbench-example) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/rfbench/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/rfbench) · [Apify](https://apify.com/raydeoliveira/rfbench-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/rfbench) |
-| **[FlightMortem](https://github.com/raydeoliveira/flightmortem)** | `fm_inspect_log`, `fm_power_health`, `fm_fft_spectrum`, `fm_crash_diagnose` | `$0.01–$0.015` / [$29 Pro](https://buy.polar.sh/polar_cl_qBGivPZfy8sSjg81OkKqtWmXZqGorfs4jLAQC4QojVO) | [Browser Demo](https://www.raymonddeoliveira.com/software#flightmortem-example) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/flightmortem/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/flightmortem) · [Apify](https://apify.com/raydeoliveira/flightmortem-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/flightmortem) |
-| **[Spatial MCP Oracle](https://github.com/raydeoliveira/spatial-mcp-worker)** | `spatial_link_budget`, `spatial_list_quirks` | `$0.005–$0.01` x402 / Bundle | [Workbench](https://www.raymonddeoliveira.com/software#workbench) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/spatial-mcp-worker/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/spatial-mcp-worker) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/spatial-mcp-worker) · [Hub](https://www.raymonddeoliveira.com/software#spatial-mcp-worker) |
+| **[RFBench](https://github.com/raydeoliveira/rfbench)** | `rf_smith_transform`, `rf_link_budget`, `rf_txline`, `rf_touchstone_analyze` | `$0.01–$0.02` / [$29 Pro](https://buy.polar.sh/polar_cl_mOqAzUHFS8WLUnO5GA1QR7C7933zfjDqIA4h44MLSGA) | [Browser Demo](https://www.raymonddeoliveira.com/software/rfbench) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/rfbench/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/rfbench) · [Apify](https://apify.com/raydeoliveira/rfbench-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/rfbench) |
+| **[FlightMortem](https://github.com/raydeoliveira/flightmortem)** | `fm_inspect_log`, `fm_power_health`, `fm_fft_spectrum`, `fm_crash_diagnose` | `$0.01–$0.015` / [$29 Pro](https://buy.polar.sh/polar_cl_qBGivPZfy8sSjg81OkKqtWmXZqGorfs4jLAQC4QojVO) | [Browser Demo](https://www.raymonddeoliveira.com/software/flightmortem) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/flightmortem/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/flightmortem) · [Apify](https://apify.com/raydeoliveira/flightmortem-mcp) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/flightmortem) |
+| **[Spatial MCP Worker](https://github.com/raydeoliveira/spatial-mcp-worker)** | `spatial_link_budget`, `spatial_list_quirks` | `$0.005–$0.01` x402 / Bundle | [Workbench](https://www.raymonddeoliveira.com/software#workbench) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/spatial-mcp-worker/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/spatial-mcp-worker) · [Connector](https://glama.ai/mcp/connectors/io.github.raydeoliveira/spatial-mcp-worker) · [Hub](https://www.raymonddeoliveira.com/software#spatial-mcp-worker) |
 
 ```bash
 claude mcp add --transport http qasmguard https://qasmguard-mcp.raymond-deoliveira.workers.dev/mcp
@@ -26,41 +47,34 @@ claude mcp add --transport http flightmortem https://flightmortem-mcp.raymond-de
 claude mcp add --transport http spatial-mcp-worker https://spatial-mcp-worker.raymond-deoliveira.workers.dev/mcp
 ```
 
----
+</details>
 
-## Local Hardware, Firmware & Bench CLIs + MCP Servers (11 Tools)
+<details>
+<summary>Eleven local utilities, Homebrew and prices</summary>
 
-Eleven clean-room C17, Swift, and Python utilities (`142 KB` to `1.9 MB`, no runtime packages on macOS, `--json` + `--describe` + stdio MCP, and 15-second rollback safety on hardware writes).
+Sizes below are for the Apple Silicon executables in decimal units. Homebrew uses the full name. For example, `brew install raydeoliveira/tap/edidsmith` installs the EDID parser.
 
-**Install via Homebrew (`macOS` Apple Silicon; `Linux x86_64` for all 9 compiled CLIs `depthpipe`/`edidsmith`/`ergctl`/`glassweave`/`luxdmx`/`pdprobe`/`stereoweave`/`uvcpipe`/`xrctl`; `macOS` and `Linux` on arm64 and x86_64 for `gcodeguard`; `Python 3.12+` for `dutybench`). Homebrew 7 needs the full `raydeoliveira/tap/<name>`: after a bare `brew tap`, a short name is refused as coming from an untrusted tap.**
+The [platform and testing notes](https://www.raymonddeoliveira.com/software#verification) cover the differences between the Mac and Linux builds. The [Spatial Bundle](https://www.raymonddeoliveira.com/software#bundle) includes EdidSmith, xrctl, DepthPipe and GlassWeave for $49.
 
-```bash
-brew install raydeoliveira/tap/{dutybench,edidsmith,xrctl,depthpipe,glassweave,stereoweave,luxdmx,ergctl,pdprobe,uvcpipe,gcodeguard}
-```
-
-**Spatial 3D Wedge Complete Bundle:** [**All 4 Spatial CLIs for $49 one-time (save $57 vs. $106 separately)**](https://buy.polar.sh/polar_cl_KTtCY3iQC4bzjqp93aC6LCog8UZqzZzuDgkAs3BvF74) (includes 4 perpetual keys for 3 devices each + unlocked `spatial-mcp-worker` calls).
-
-| Utility | Size / Runtime | What It Does | Free Core / Pro | Links |
+| Utility | Mac size / Runtime | What It Does | Free Core / Pro | Links |
 |---|---|---|---|---|
-| **[DutyBench](https://github.com/raydeoliveira/dutybench)** | `Python 3.11+` | Firmware current-draw regression verifier for Joulescope CSVs & matched operating phases | Free Eval | [Release](https://github.com/raydeoliveira/dutybench/releases/tag/v0.1.0) · [MCP Reg](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.raydeoliveira%2Fdutybench-firmware-power/versions/latest) |
-| **[EdidSmith](https://github.com/raydeoliveira/edidsmith)** | `1.1 MB` | VESA EDID 1.4 / CTA-861 / DisplayID 2.1 parser, CVT-RB2 link-budget solver & safe rollback overrides (`macOS`/`Linux`) | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_pIMhrQJ83UQ82DxtgU7wU4yRWDOm9KHFbH32k35gjKV) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/edidsmith/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/edidsmith) · [Hub](https://www.raymonddeoliveira.com/software#edidsmith) |
-| **[xrctl](https://github.com/raydeoliveira/xrctl)** | `142 KB` | 4-vendor C17 AR glasses CLI & MCP (XREAL, VITURE, Rokid, RayNeo): 2D/3D SBS rollback, tint, 120 Hz, 1000 Hz IMU (`macOS`/`Linux`) | Free Core / [$19 Pro](https://buy.polar.sh/polar_cl_xBuVDUMFZ51noqtr3hX44WD57cnL7LkElA3lL2Hy2Dc) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/xrctl/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/xrctl) · [Hub](https://www.raymonddeoliveira.com/software#xrctl) |
-| **[DepthPipe](https://github.com/raydeoliveira/depthpipe)** | `937 KB` | 2D-to-3D Metal DIBR, CoreML Depth Anything V2 & MV-HEVC Spatial Video on Apple Silicon macOS; `probe`, `profile`, ISO BMFF `inspect`, `mcp` & Vulkan layer scaffold on Linux `x86_64` | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_pM3CJwYQ9ilUfvBxDVLf0iMGnTBJltLssCFFj1YSozm) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/depthpipe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/depthpipe) · [Hub](https://www.raymonddeoliveira.com/software#depthpipe) |
-| **[GlassWeave](https://github.com/raydeoliveira/glassweave)** | `936 KB` | Cross-OS eye-tracked glasses-free 3D display CLI & MCP (Samsung Odyssey 3D, SpatialLabs, ASUS, Lenovo; `macOS`/`Linux`) | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_RVXA4XqANyC7aXm12WybluTFQ7u2cxvoClgln2MWxuk) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/glassweave/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/glassweave) · [Hub](https://www.raymonddeoliveira.com/software#glassweave) |
-| **[StereoWeave](https://github.com/raydeoliveira/stereoweave)** | `793 KB` | Apple Silicon macOS EDID 3D/RGB-4:4:4 override, 8-layout Metal stereo weaver & MV-HEVC converter; display probe & EDID tools on Linux x86_64 | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_MrcR0NZr2XlxyaOUb0Mb1LfcYkpRB95tdMtpr1Okyyf) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/stereoweave/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/stereoweave) · [Hub](https://www.raymonddeoliveira.com/software#stereoweave) |
-| **[LuxDMX](https://github.com/raydeoliveira/luxdmx)** | `1.0 MB` | Zero-driver Art-Net 4 & E1.31 sACN LAN lighting CLI & MCP: CIE `duv`/gels, cinema fixtures & atomic scenes (`macOS`/`Linux`) | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_Gk5jd6VHJSUwKgvf186L8EyTDH8s4OsNmQOvG491AaB) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/luxdmx/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/luxdmx) · [Hub](https://www.raymonddeoliveira.com/software#luxdmx) |
-| **[Ergctl](https://github.com/raydeoliveira/ergctl)** | `2.12 MB` | Cross-OS FTMS & Concept2 PM5 CLI, live TUI, `.fit`/TCX/ZWO/MRC export & live bidirectional AI-coaching MCP server (`macOS`/`Linux`) | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_yZX7OxANm5KpsXGmC233dm9mMCtARhSPMuFjw0XfvhT) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/ergctl/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/ergctl) · [Hub](https://www.raymonddeoliveira.com/software#ergctl) |
-| **[pdprobe](https://github.com/raydeoliveira/pdprobe)** | `212 KB` | C17 macOS & Linux USB-C PDO/cable bottleneck auditor, Power-Z KM003C / FNIRSI FNB58 telemetry & PD/PPS trigger | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_oS3ab3YwDFdjshc4Fd3dTqa6cGsnJKJyHUnlt2fWdQz) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/pdprobe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/pdprobe) · [Hub](https://www.raymonddeoliveira.com/software#pdprobe) |
-| **[uvcpipe](https://github.com/raydeoliveira/uvcpipe)** | `225 KB` | Cross-OS C17 UVC HDMI capture, localhost MJPEG viewer & CH9329 serial HID CLI + MCP (`macOS`/`Linux`/`Windows`) | Free Eyes · [$19 Pro](https://buy.polar.sh/polar_cl_ZYe4DgatGrujYxoXUQ80f2zwwuM71Jspoxdew1Iac1c) Live HID | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe) · [Hub](https://www.raymonddeoliveira.com/software#uvcpipe) |
-| **[gcodeguard](https://github.com/raydeoliveira/gcodeguard)** | `205 KB` | C17 preflight check for sliced 3D-printer G-code (Marlin, Prusa, Klipper, RepRapFirmware, Bambu): moves outside the bed, cold extrusion, EEPROM writes & truncated files; CLI + MCP (`macOS`/`Linux`/`Windows`) | Free | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/gcodeguard/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/gcodeguard) · [Hub](https://www.raymonddeoliveira.com/software#gcodeguard) |
+| **[DutyBench](https://github.com/raydeoliveira/dutybench)** | `Python 3.11+` | A radio can drain a battery faster by spending more time awake. DutyBench compares matching phases in Joulescope CSV files. Firmware power profiling by CLI or MCP. | Free Eval | [Release](https://github.com/raydeoliveira/dutybench/releases/tag/v0.1.0) · [MCP Reg](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.raydeoliveira%2Fdutybench-firmware-power/versions/latest) |
+| **[EdidSmith](https://github.com/raydeoliveira/edidsmith)** | `1.12 MB` | Which modes did the monitor advertise? EdidSmith is an EDID parser and MCP server for macOS and Linux. It checks HDMI and DisplayPort bandwidth. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_pIMhrQJ83UQ82DxtgU7wU4yRWDOm9KHFbH32k35gjKV) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/edidsmith/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/edidsmith) · [Hub](https://www.raymonddeoliveira.com/software#edidsmith) |
+| **[xrctl](https://github.com/raydeoliveira/xrctl)** | `182 KB` | An AR glasses MCP server and CLI. Switch supported XREAL and VITURE models between 2D and 3D. Rokid and RayNeo support is limited to sensors. Tested with protocol fixtures. | Free Core / [$19 Pro](https://buy.polar.sh/polar_cl_xBuVDUMFZ51noqtr3hX44WD57cnL7LkElA3lL2Hy2Dc) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/xrctl/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/xrctl) · [Hub](https://www.raymonddeoliveira.com/software#xrctl) |
+| **[DepthPipe](https://github.com/raydeoliveira/depthpipe)** | `960 KB` | Convert 2D video to a stereo pair or encode MV-HEVC on Apple Silicon. On Linux the CLI and MCP server can inspect a file and report its video metadata. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_pM3CJwYQ9ilUfvBxDVLf0iMGnTBJltLssCFFj1YSozm) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/depthpipe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/depthpipe) · [Hub](https://www.raymonddeoliveira.com/software#depthpipe) |
+| **[GlassWeave](https://github.com/raydeoliveira/glassweave)** | `959 KB` | Calibrate lens pitch and slant for a glasses-free 3D display. Live eye tracking uses a UVC webcam on macOS. On Linux you can supply eye coordinates. CLI and MCP server. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_RVXA4XqANyC7aXm12WybluTFQ7u2cxvoClgln2MWxuk) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/glassweave/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/glassweave) · [Hub](https://www.raymonddeoliveira.com/software#glassweave) |
+| **[StereoWeave](https://github.com/raydeoliveira/stereoweave)** | `828 KB` | Convert between side-by-side 3D and MV-HEVC spatial video on an Apple Silicon Mac. The CLI and MCP server also inspect EDIDs and check display bandwidth on Linux. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_MrcR0NZr2XlxyaOUb0Mb1LfcYkpRB95tdMtpr1Okyyf) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/stereoweave/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/stereoweave) · [Hub](https://www.raymonddeoliveira.com/software#stereoweave) |
+| **[LuxDMX](https://github.com/raydeoliveira/luxdmx)** | `1.04 MB` | A DMX lighting MCP server and CLI for macOS and Linux. LuxDMX sends cues over the local network with Art-Net 4 or sACN. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_Gk5jd6VHJSUwKgvf186L8EyTDH8s4OsNmQOvG491AaB) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/luxdmx/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/luxdmx) · [Hub](https://www.raymonddeoliveira.com/software#luxdmx) |
+| **[Ergctl](https://github.com/raydeoliveira/ergctl)** | `2.23 MB` | A workout dashboard and MCP server for Bluetooth FTMS trainers and Concept2 PM5 monitors. Live connections require an Apple Silicon Mac. Linux supports simulation and export. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_yZX7OxANm5KpsXGmC233dm9mMCtARhSPMuFjw0XfvhT) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/ergctl/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/ergctl) · [Hub](https://www.raymonddeoliveira.com/software#ergctl) |
+| **[pdprobe](https://github.com/raydeoliveira/pdprobe)** | `269 KB` | Is the USB-C charger limiting power, or is it the cable? Read Power Delivery profiles on macOS and Linux. The CLI and MCP server also work with Power-Z KM003C and FNIRSI FNB58 meters. | Free Core / [$29 Pro](https://buy.polar.sh/polar_cl_oS3ab3YwDFdjshc4Fd3dTqa6cGsnJKJyHUnlt2fWdQz) | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/pdprobe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/pdprobe) · [Hub](https://www.raymonddeoliveira.com/software#pdprobe) |
+| **[uvcpipe](https://github.com/raydeoliveira/uvcpipe)** | `249 KB` | See another computer’s boot screen in a browser. UVCpipe is an HDMI capture MCP server and CLI for USB UVC cards on macOS, Linux and Windows. Keyboard and mouse control require a CH9329 bridge. | Free Eyes · [$19 Pro](https://buy.polar.sh/polar_cl_ZYe4DgatGrujYxoXUQ80f2zwwuM71Jspoxdew1Iac1c) Live HID | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/uvcpipe) · [Setup](https://www.raymonddeoliveira.com/software/uvcpipe) |
+| **[gcodeguard](https://github.com/raydeoliveira/gcodeguard)** | `210 KB` | An offline G-code preflight checker for 3D printers. Catch moves beyond the bed and cold extrusion before printing. The CLI and MCP server never send commands to the printer. | Free | [![Glama](https://glama.ai/mcp/servers/raydeoliveira/gcodeguard/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/gcodeguard) · [Hub](https://www.raymonddeoliveira.com/software#gcodeguard) |
 
-### Agent Skills (`skills.sh`) & Official MCP Registry
-- **Official MCP Registry (16/16 active):** [`io.github.raydeoliveira/*`](https://registry.modelcontextprotocol.io/v0.1/servers?version=latest&search=raydeoliveira)
-- **Agent Skills:** Every repository ships a `SKILL.md` (`npx skills add raydeoliveira/<slug>`, e.g. `npx skills add raydeoliveira/qasmguard`, `npx skills add raydeoliveira/qecguard`, `npx skills add raydeoliveira/rfbench`, `npx skills add raydeoliveira/flightmortem`, `npx skills add raydeoliveira/dutybench`, `npx skills add raydeoliveira/uvcpipe`, `npx skills add raydeoliveira/pdprobe`).
 
----
+</details>
 
 ## Elsewhere
-- **Full Site & Advisory:** [raymonddeoliveira.com](https://www.raymonddeoliveira.com) · [About](https://www.raymonddeoliveira.com/about) · [Work with me](https://www.raymonddeoliveira.com/work-with-me)
-- **Writing & Talks:** [raymonddeoliveira.com/writing](https://www.raymonddeoliveira.com/writing) · [The Open Log (Substack)](https://raymonddeoliveira.substack.com/)
-- **Contact:** `contact@raymonddeoliveira.com`
+
+I’m writing [The Heart Machine](https://www.raymonddeoliveira.com/writing#books) for my descendants. I publish installments on [The Open Log](https://raymonddeoliveira.substack.com/).
+
+[Website](https://www.raymonddeoliveira.com) · [X](https://x.com/rayofolives) · [contact@raymonddeoliveira.com](mailto:contact@raymonddeoliveira.com)
